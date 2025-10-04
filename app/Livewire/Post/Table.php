@@ -18,4 +18,4 @@ class Table extends Component
     {
         return view('livewire.post.table');
     }
-}
+} 

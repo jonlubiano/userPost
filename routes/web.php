@@ -5,10 +5,13 @@ use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
 use Illuminate\Support\Facades\Route;
 use App\Livewire\Post\Table;
+use App\Livewire\User\Table as UserTable;
 
 
 
 Route::get('/post', Table::class)->name('post.index');
+Route::get('/user', UserTable::class)->name('user.index');
+
 
 Route::get('/', function () {
     return view('welcome');
